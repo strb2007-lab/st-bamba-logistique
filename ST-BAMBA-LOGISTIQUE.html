@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10284d">
+<meta name="description" content="ST BAMBA LOGISTIQUE — transport international, suivi de colis et demandes de devis dans le monde entier, selon les itinéraires disponibles.">
+<title>ST BAMBA LOGISTIQUE — Votre confiance, notre priorité</title>
+<style>
+*{box-sizing:border-box} :root{--navy:#10284d;--navy2:#1d416e;--red:#bd3935;--gold:#d8b85d;--ink:#172746;--muted:#6d788c;--paper:#f4f6fa;--line:#e4e9f1;--white:#fff}
+html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .18s,background .18s,color .18s,box-shadow .18s}button:active{transform:scale(.97)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d8b85d80;outline-offset:2px}
+.topbar{background:#fff;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:12px clamp(16px,4vw,58px);position:sticky;top:0;z-index:10;box-shadow:0 3px 20px #10284d12;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy);flex:none}.brand b{font-size:15px;line-height:1.04;letter-spacing:.5px}.brand small{display:block;color:var(--muted);font-size:10px;font-style:italic;margin-top:5px}
+.logo,.mini-logo{width:47px;height:47px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:900;color:var(--navy);position:relative;background:#fff}.logo span,.mini-logo span{color:var(--red);position:absolute;transform:translate(8px,8px)}
+nav{display:flex;align-items:center;gap:3px;flex-wrap:wrap}nav button{border:0;background:transparent;color:#30405c;border-radius:9px;padding:10px 11px;font-size:12px;font-weight:750}nav button:hover,nav button.active{background:#eef2f8;color:var(--red)}.menu-toggle{display:none;border:0;background:var(--navy);color:#fff;border-radius:8px;padding:9px 12px}
+.page{display:none}.page.active{display:block;animation:appear .24s ease}@keyframes appear{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero{width:min(1200px,94%);margin:26px auto 0;border-radius:24px;min-height:475px;padding:clamp(28px,5vw,64px);color:white;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,.7fr);align-items:center;gap:34px;background:linear-gradient(100deg,#0b204cf5 0%,#10284ddf 55%,#10284d50 100%),url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1800&q=85') center/cover;box-shadow:0 20px 50px #10284d25}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#f0d47c}.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-2px;margin:17px 0}.hero h1 em{font-style:normal;color:#e7c96d}.hero-copy>p:not(.eyebrow){max-width:620px;line-height:1.7;color:#e3eaf5;font-size:15px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin:25px 0}.btn{border:0;border-radius:10px;padding:13px 18px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:10px}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #10284d20}.btn.gold{background:var(--gold);color:#172746}.btn.ghost{background:#ffffff16;border:1px solid #ffffff80;color:#fff}.btn.navy{background:var(--navy);color:#fff}.btn.navy:hover{background:var(--red)}.btn.outline{border:1px solid #cbd4e2;color:var(--navy);background:white}.btn.danger{background:#fff0ef;color:#a52c29;border:1px solid #f1cecb}.btn.small{padding:9px 12px;font-size:11px}.hero-tags{display:flex;gap:14px;flex-wrap:wrap;color:#f5e6b6;font-size:11px}.hero-card{background:#ffffffed;color:var(--ink);padding:25px;border:1px solid #ffffff80;border-radius:18px;box-shadow:0 15px 40px #06152b40}.card-icon{font-size:34px;display:block;margin-bottom:12px}.hero-card b{font-size:18px;color:var(--navy)}.hero-card p{color:var(--muted);line-height:1.55;font-size:13px}.text-btn{background:transparent;border:0;color:var(--red);font-weight:800;padding:7px 0}
+.stats{width:min(1050px,92%);margin:0 auto 52px;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border:1px solid var(--line);border-radius:0 0 17px 17px;box-shadow:0 8px 28px #10284d09}.stats div{padding:19px;text-align:center;border-right:1px solid var(--line);display:grid;gap:4px}.stats div:last-child{border:0}.stats b{font-size:25px;color:var(--navy)}.stats span{font-size:11px;color:var(--muted)}
+.section-head{text-align:center;padding:0 16px;margin:35px auto 22px}.eyebrow-dark{color:#9a7826;font-size:10px;font-weight:900;letter-spacing:2px}.section-head h2{color:var(--navy);font-size:28px;margin:9px 0}.section-head p{color:var(--muted);font-size:13px}
+.service-grid{width:min(1150px,94%);margin:0 auto 35px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.service-card{border:1px solid var(--line);background:#fff;border-radius:16px;padding:24px 18px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:9px;min-height:200px;box-shadow:0 8px 24px #10284d08}.service-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 15px 28px #10284d14}.service-card>span{font-size:32px}.service-card b{font-size:16px;color:var(--navy)}.service-card small{line-height:1.5;color:var(--muted)}.service-card i{font-size:11px;color:var(--red);font-style:normal;font-weight:800;margin-top:auto}
+.wide-cta{width:min(1150px,94%);margin:0 auto 28px;padding:22px 26px;background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:20px}.wide-cta b{color:var(--navy);font-size:17px}.wide-cta p{margin:5px 0 0;color:var(--muted);font-size:12px}.demo-note{width:min(1150px,94%);margin:18px auto 30px;color:#7b8494;font-size:11px;line-height:1.6}
+.panel{width:min(950px,93%);margin:34px auto;padding:clamp(22px,4vw,42px);background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 35px #10284d0b;min-height:360px}.return{background:#f4f6fa;border:1px solid #dce3ed;color:var(--navy);border-radius:22px;padding:9px 14px;font-size:12px;font-weight:800;margin-bottom:22px}.return:hover{background:var(--navy);color:white}.panel h1{color:var(--navy);font-size:clamp(28px,4vw,38px);margin:9px 0 10px}.lead{color:var(--muted);line-height:1.65;font-size:14px;margin:0 0 24px}.service-detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:25px}.service-detail-grid article,.contact-grid>div{border:1px solid var(--line);border-radius:14px;padding:20px}.service-detail-grid article>span,.contact-grid span{font-size:28px}.service-detail-grid h2{color:var(--navy);font-size:17px}.service-detail-grid p,.contact-grid p{font-size:13px;line-height:1.6;color:var(--muted);min-height:60px}.info-box,.warning{padding:16px 18px;border-radius:12px;background:#f3f6fb;border:1px solid #e3eaf4;margin:22px 0;color:#465675;font-size:12px;line-height:1.6}.info-box b{color:var(--navy)}.info-box p{margin:5px 0 0}.warning{background:#fff7e7;border-color:#f1dfb8;color:#76591e}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.form-grid label,.admin-actions label{display:grid;gap:7px;font-size:12px;font-weight:800;color:#344665}.form-grid input,.form-grid select,.form-grid textarea,.inline-form input,.track-form input,.admin-actions input,.admin-actions select{width:100%;border:1px solid #d5dce7;border-radius:9px;padding:12px 13px;background:#fff;color:var(--ink);font-size:13px;min-width:0}.form-grid textarea{resize:vertical}.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus,.inline-form input:focus,.track-form input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d8b85d26;outline:0}.full{grid-column:1/-1}.check{display:flex!important;align-items:flex-start;font-weight:500!important;line-height:1.5}.check input{width:auto;margin:2px 3px 0 0}.feedback{margin-top:16px;padding:12px 15px;background:#edf7ef;border:1px solid #cce8d1;border-radius:9px;color:#245b34;font-size:13px;line-height:1.5;min-height:0}.feedback:empty{display:none}
+.track-form{display:flex;gap:10px;max-width:650px}.track-form input{flex:1}.track-result{margin-top:22px}.empty-state{border:1px dashed #cfd8e6;border-radius:13px;padding:28px;text-align:center;color:var(--muted);display:grid;justify-items:center;gap:8px;font-size:13px}.empty-state b{color:var(--navy)}.shipment-card,.quote-card{border:1px solid var(--line);border-radius:13px;padding:17px;margin:12px 0;background:#fff}.shipment-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.shipment-top>div{display:grid;gap:4px}.shipment-top small,.route small{font-size:9px;letter-spacing:1px;color:var(--muted);font-weight:800}.shipment-top b{font-size:17px;color:var(--navy)}.badge{border-radius:20px;padding:7px 10px;font-size:10px;font-weight:800}.badge.done{background:#e5f5e9;color:#22613a}.badge.alert{background:#fff0ed;color:#a12e28}.badge.moving{background:#e9f1ff;color:#244e8d}.badge.pending{background:#fff6df;color:#80601b}.route{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;background:#f7f9fc;padding:14px;border-radius:10px;margin:15px 0}.route>div{display:grid;gap:5px}.route>div:last-child{text-align:right}.route>span{color:var(--red);font-size:20px}.route b{font-size:13px;color:var(--navy)}.shipment-meta,.shipment-note{font-size:11px;color:var(--muted);line-height:1.5}.shipment-note{background:#fff9e9;padding:9px;border-radius:8px;color:#6b5420}.shipment-card details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.shipment-card summary{cursor:pointer;color:var(--navy);font-size:12px;font-weight:800}.timeline{margin:15px 0 0 5px}.timeline-row{display:flex;gap:12px;position:relative;padding:0 0 17px 0}.timeline-row:not(:last-child):before{content:"";position:absolute;left:5px;top:13px;bottom:-1px;width:2px;background:#dfe5ee}.dot{width:12px;height:12px;border-radius:50%;background:#c9d2df;flex:none;z-index:1;margin-top:2px}.dot.done{background:#3e9b5b}.dot.alert{background:#c44942}.dot.moving{background:#4677bd}.timeline-row div{display:grid;gap:4px}.timeline-row b{font-size:12px;color:var(--navy)}.timeline-row small,.timeline-row p{font-size:10px;color:var(--muted);margin:0}
+.inline-form{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.inline-form label{width:100%;font-size:12px;font-weight:800;color:#344665}.inline-form input{max-width:400px}.result-list{margin-top:20px}.result-list h2,.panel h2{font-size:18px;color:var(--navy)}.admin-actions{border-top:1px solid var(--line);margin-top:15px;padding-top:13px;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}.admin-actions button{justify-self:start}.list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px}.quote-card b{font-size:13px;color:var(--navy)}.quote-card p,.quote-card span,.quote-card small{font-size:11px;line-height:1.5;color:var(--muted);display:block}.shipment-list{display:grid;gap:8px}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.contact-grid>div{display:flex;flex-direction:column;align-items:flex-start}.contact-grid b{color:var(--navy);margin-top:10px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#10284d;color:white;padding:12px 18px;border-radius:10px;font-size:12px;box-shadow:0 10px 30px #10284d40;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{background:var(--navy);color:#fff;text-align:center;padding:28px 16px;display:grid;gap:8px;margin-top:45px}footer>div{display:grid;gap:5px}footer strong{letter-spacing:1.2px;font-size:14px}footer span{font-size:11px;color:#e8ce7e;font-style:italic}footer small{font-size:10px;color:#c3cede}
+.assistant{position:fixed;right:20px;bottom:18px;z-index:30}.assistant-toggle{display:flex;align-items:center;gap:9px;border:0;border-radius:28px;background:var(--navy);color:#fff;padding:7px 15px 7px 7px;font-size:12px;font-weight:800;box-shadow:0 8px 26px #081b3980}.assistant-toggle:hover{background:var(--red);transform:translateY(-2px)}.mini-logo{width:37px;height:37px;font-size:16px;flex:none}.mini-logo span{transform:translate(6px,6px)}.assistant-panel{position:absolute;right:0;bottom:58px;width:min(360px,calc(100vw - 24px));height:440px;max-height:70vh;background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:0 18px 55px #081b3940;overflow:hidden;display:flex;flex-direction:column}.assistant-panel[hidden]{display:none}.assistant-head{display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;padding:12px}.assistant-head>div{display:grid;gap:4px;flex:1}.assistant-head b{font-size:11px}.assistant-head small{font-size:10px;color:#e5d39a}.assistant-head>button{border:0;background:transparent;color:#fff;font-size:25px}.assistant-messages{padding:13px;overflow:auto;flex:1;background:#f7f8fb}.bot-message,.user-message{font-size:12px;line-height:1.55;padding:10px 12px;border-radius:12px;max-width:91%;margin:0 0 9px}.bot-message{background:#fff;border:1px solid var(--line);color:#283852}.user-message{background:#e8eef8;color:#18365f;margin-left:auto}.quick-questions{display:flex;flex-wrap:wrap;gap:6px}.quick-questions button{border:1px solid #d8c27d;background:#fffaf0;color:#6b5420;border-radius:20px;padding:7px 9px;font-size:10px;font-weight:800}#assistantForm{display:flex;gap:7px;padding:10px;border-top:1px solid var(--line)}#assistantForm input{min-width:0;flex:1;border:1px solid #d5dce7;border-radius:8px;padding:10px;font-size:12px}#assistantForm button{border:0;border-radius:8px;background:var(--navy);color:white;padding:0 13px;font-size:12px;font-weight:800}
+@media(max-width:980px){.topbar{flex-wrap:wrap}.menu-toggle{display:block;margin-left:auto}nav{display:none;width:100%;padding-top:8px;border-top:1px solid var(--line)}nav.open{display:flex}nav button{flex:1 1 auto}.hero{grid-template-columns:1fr}.hero-card{max-width:420px}.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.topbar{padding:10px 14px}.brand b{font-size:13px}.logo{width:42px;height:42px}.hero{width:94%;padding:25px 21px;min-height:0;margin-top:15px}.hero h1{font-size:43px}.hero-tags{display:grid;gap:7px}.stats{margin-bottom:38px}.stats div{padding:14px 5px}.stats b{font-size:21px}.stats span{font-size:9px}.section-head h2{font-size:23px}.service-grid{gap:10px}.service-card{padding:17px 13px;min-height:190px}.service-card b{font-size:14px}.wide-cta{align-items:flex-start;flex-direction:column}.panel{padding:20px 16px;margin:18px auto}.form-grid,.service-detail-grid,.contact-grid{grid-template-columns:1fr}.full{grid-column:auto}.track-form{flex-direction:column}.track-form .btn{width:100%}.route{gap:7px;padding:10px}.route b{font-size:11px}.shipment-top{align-items:flex-start;flex-direction:column}.admin-actions{grid-template-columns:1fr}.inline-form input{max-width:none}.inline-form .btn{width:100%}.list-head{align-items:flex-start;flex-direction:column}.assistant{right:11px;bottom:10px}.assistant-panel{bottom:56px}.assistant-toggle{padding:6px}.assistant-toggle>span:last-child{display:none}footer{margin-top:30px}}
+/* Outils internes ajoutés : calcul devis et notifications */
+.admin-title-row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.admin-title-row h1{margin-right:auto}.notification-count{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:20px;background:var(--red);color:#fff;font-size:11px}.notification-inbox{border:1px solid var(--line);border-radius:13px;padding:12px;margin:12px 0 22px;background:#f8fafd;max-height:360px;overflow:auto}.notification-inbox[hidden]{display:none}.notification-item{padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;margin:8px 0}.notification-item.unread{border-left:4px solid var(--gold)}.notification-item b{font-size:13px;color:var(--navy)}.notification-item p{font-size:12px;color:var(--muted);margin:5px 0}.notification-item small{font-size:10px;color:var(--muted);display:block;margin-bottom:8px}.private-calculator{margin:20px 0;padding:18px;border:1px solid #e8d9a8;border-radius:14px;background:#fffcf2}.private-calculator h2{margin:0 0 6px}.private-calculator>p,.private-calculator small{font-size:11px;line-height:1.55;color:#77683d}.private-calculator .form-grid{margin-top:14px}.calculator-result{display:grid;gap:10px;margin-top:16px;padding:14px;background:#fff;border:1px solid #e9dfc2;border-radius:10px}.calculator-result b{font-size:13px;color:var(--navy)}.calculator-result b span{color:#17643a;font-size:16px}.calculator-result small{display:block}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-page="accueil" aria-label="ST BAMBA LOGISTIQUE, accueil"><span class="logo">S<span>T</span></span><span><b>ST BAMBA<br>LOGISTIQUE</b><small>Votre confiance, notre priorité.</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+  <nav id="mainNav" aria-label="Navigation principale">
+    <button data-page="accueil" class="active">Accueil</button><button data-page="services">Services</button><button data-page="catalogue">Catalogue</button><button data-page="devis">Demander un devis</button><button data-page="suivi">Suivi colis</button><button data-page="client">Espace client</button><button data-page="admin">Gestion</button><button data-page="contact">Contact</button>
+  </nav>
+</header>
+<main>
+<section id="accueil" class="page active">
+ <div class="hero">
+  <div class="hero-copy"><p class="eyebrow">TRANSPORT · LOGISTIQUE · COMMERCE INTERNATIONAL</p><h1>Vos marchandises,<br><em>en mouvement.</em></h1>
+  <p>Un accompagnement logistique clair, de la demande de transport jusqu'à la livraison. Des solutions entre la Chine, l’Afrique, l’Europe et le reste du monde, selon les itinéraires disponibles.</p>
+  <div class="hero-actions"><button class="btn gold" data-page="devis">Demander un devis <span>→</span></button><button class="btn ghost" data-page="suivi">Suivre un colis</button></div>
+  <div class="hero-tags"><span>✓ Suivi des expéditions</span><span>✓ Plusieurs modes de transport</span><span>✓ Accompagnement client</span></div></div>
+  <div class="hero-card"><span class="card-icon">🌍</span><b>Réseau international</b><p>Départ, destination et solution étudiés selon votre besoin.</p><button class="text-btn" data-page="devis">Préparer ma demande →</button></div>
+ </div>
+ <div class="stats"><div><b>249</b><span>pays et territoires référencés</span></div><div><b>3</b><span>modes de transport proposés</span></div><div><b>24/7</b><span>accès au suivi en ligne</span></div></div>
+ <div class="section-head"><span class="eyebrow-dark">NOS SOLUTIONS</span><h2>Un service adapté à votre expédition</h2><p>Choisissez un mode de transport ou demandez un accompagnement personnalisé.</p></div>
+ <div class="service-grid">
+  <button class="service-card" data-page="services"><span>🚢</span><b>Fret maritime</b><small>Conteneurs et marchandises, selon disponibilité.</small><i>Découvrir →</i></button>
+  <button class="service-card" data-page="services"><span>✈️</span><b>Fret aérien</b><small>Envois nécessitant un acheminement aérien.</small><i>Découvrir →</i></button>
+  <button class="service-card" data-page="services"><span>🚚</span><b>Transport routier</b><small>Marchandises, utilitaires et livraisons.</small><i>Découvrir →</i></button>
+  <button class="service-card" data-page="services"><span>🚘</span><b>Véhicules</b><small>Demande de transport de voitures et utilitaires.</small><i>Découvrir →</i></button>
+ </div>
+ <div class="wide-cta"><div><b>Vous recherchez une pièce ou un équipement ?</b><p>Voiture, utilitaire, camion ou bus : envoyez une photo ou une référence. Nous étudierons votre demande auprès de nos partenaires.</p></div><button class="btn navy" data-page="catalogue">Voir le catalogue</button></div>
+ <div class="wide-cta"><div><b>Vous avez un projet de transport ?</b><p>Décrivez votre marchandise et votre itinéraire. Nous étudierons votre demande.</p></div><button class="btn navy" data-page="devis">Obtenir un devis</button></div>
+ <p class="demo-note">Aperçu de démonstration — les demandes et données sont enregistrées uniquement dans ce navigateur. Les prestations, tarifs et itinéraires doivent être confirmés avant toute commande.</p>
+</section>
+
+<section id="services" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">NOS PRESTATIONS</span><h1>Services logistiques</h1><p class="lead">ST BAMBA LOGISTIQUE étudie les besoins de transport selon la nature de la marchandise, les pays concernés et les contraintes de livraison.</p>
+ <div class="service-detail-grid">
+  <article><span>🚢</span><h2>Fret maritime</h2><p>Pour les marchandises volumineuses ou les expéditions planifiées. Les ports, délais, frais et formalités sont confirmés sur devis.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+  <article><span>✈️</span><h2>Fret aérien</h2><p>Pour les envois nécessitant un transport aérien. Acceptation, poids, dimensions, délais et destination à confirmer.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+  <article><span>🚚</span><h2>Transport routier</h2><p>Acheminement par camion ou véhicule utilitaire, selon les zones desservies et les partenaires disponibles.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+  <article><span>🚘</span><h2>Véhicules & équipements</h2><p>Demandes concernant voitures, utilitaires, camions et équipements. Les conditions de transport et d'importation sont vérifiées au cas par cas.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+ </div>
+ <div class="info-box"><b>Couverture géographique</b><p>Le formulaire comprend les pays et territoires du monde. Les villes peuvent être saisies librement. La présence d’un pays dans la liste ne garantit pas qu’un trajet y soit disponible : chaque itinéraire doit être confirmé.</p></div>
+</section>
+
+
+<section id="catalogue" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button>
+ <span class="eyebrow-dark">CATALOGUE INDICATIF</span>
+ <h1>Pièces, véhicules & équipements</h1>
+ <p class="lead">Décrivez ce que vous recherchez, même si vous ne connaissez pas la référence. Vous pouvez joindre une photo, préciser le véhicule et la quantité souhaitée. Nous étudierons la disponibilité auprès de nos partenaires.</p>
+ <div class="info-box"><b>Comment ça fonctionne ?</b><p>Choisissez une famille de produits, puis envoyez une demande de devis. La présence d'une catégorie ne garantit pas que chaque référence soit disponible. Les marques, l'origine, la qualité, le prix et le délai sont confirmés avant toute commande.</p></div>
+ <div class="service-detail-grid">
+  <article><span>🚗</span><h2>Voitures, SUV & 4x4</h2><p>Pièces d'entretien, freinage, suspension, refroidissement, transmission et accessoires.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🚐</span><h2>Utilitaires & camionnettes</h2><p>Pièces mécaniques, électriques, filtres, batteries, embrayage et équipements.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🚛</span><h2>Camions & poids lourds</h2><p>Pièces de freinage, refroidissement, suspension, moteur et consommables, selon références.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🚌</span><h2>Bus & autocars</h2><p>Pièces et composants pour entretien et réparation, selon modèle et disponibilité.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>❄️</span><h2>Refroidissement</h2><p>Radiateurs, intercoolers, refroidisseurs d'huile, durites, ventilateurs et composants associés.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🛑</span><h2>Freinage & sécurité</h2><p>Plaquettes, disques, étriers, tambours et composants compatibles à identifier.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>⚙️</span><h2>Moteur & transmission</h2><p>Filtres, courroies, pompes, pièces moteur et transmission selon références exactes.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🔋</span><h2>Électricité automobile</h2><p>Batteries, alternateurs, démarreurs, bobines, bougies et composants électriques.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🛞</span><h2>Pneus & roues</h2><p>Pneus tourisme, SUV, utilitaires, camions et bus, selon dimensions et disponibilité.</p><button class="btn outline" data-page="devis">Demander une pièce</button></article>
+  <article><span>🧰</span><h2>Autres équipements</h2><p>Vous recherchez un matériel ou une pièce qui n'apparaît pas ici ? Envoyez-nous une photo ou une description.</p><button class="btn outline" data-page="devis">Faire une demande spéciale</button></article>
+ </div>
+  <article><span>🏗️</span><h2>Matériaux de construction</h2><p>Ciment, matériaux de finition, plomberie, quincaillerie et fournitures de chantier, selon disponibilité et règles d’importation.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+  <article><span>🧴</span><h2>Plastiques & emballages</h2><p>Films, sacs, emballages, contenants, matières et produits plastiques. La matière, les dimensions et les quantités seront précisées sur devis.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+  <article><span>💡</span><h2>Fournitures électriques</h2><p>Câbles, prises, interrupteurs, éclairage, disjoncteurs et matériel électrique. Les normes et certifications seront vérifiées selon le pays.</p><button class="btn outline" data-page="devis">Demander un devis</button></article>
+ <div class="wide-cta"><div><b>Vous ne connaissez pas le nom de la pièce ?</b><p>Envoyez une photo et les informations du véhicule. Notre équipe étudiera votre demande avec ses partenaires.</p></div><button class="btn navy" data-page="devis">Envoyer ma demande</button></div>
+ <p class="demo-note">Catalogue indicatif. Les pièces d'origine (OEM) et les pièces de rechange (aftermarket) doivent être clairement identifiées et leur compatibilité confirmée avant achat.</p>
+</section>
+
+<section id="devis" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">VOTRE PROJET</span><h1>Demander un devis</h1><p class="lead">Remplissez les informations connues. Aucun paiement n'est demandé dans ce formulaire.</p>
+ <form id="quoteForm" class="form-grid">
+  <label>Nom et prénom / entreprise *<input id="qName" required maxlength="100" placeholder="Votre nom ou société"></label>
+  <label>Adresse e-mail *<input id="qEmail" type="email" required maxlength="140" placeholder="nom@exemple.com"></label>
+  <label>Téléphone<input id="qPhone" maxlength="40" placeholder="+33… / +225…"></label><label>WhatsApp<input id="qWhatsapp" maxlength="40" placeholder="+33… / +225…"></label><label class="full">Adresse de livraison souhaitée<input id="qAddress" maxlength="250" placeholder="Adresse complète, ville, code postal"></label>
+  <label>Type de transport *<select id="qMode" required><option value="">Choisir…</option><option>Maritime</option><option>Aérien</option><option>Routier</option><option>Transport de véhicule</option><option>À déterminer</option></select></label>
+  <label>Pays de départ *<select id="qFromCountry" required></select></label>
+  <label>Ville de départ<input id="qFromCity" list="worldCities" required placeholder="Ville de départ"></label>
+  <label>Pays de destination *<select id="qToCountry" required></select></label>
+  <label>Ville de destination<input id="qToCity" list="worldCities" required placeholder="Ville de destination"></label>
+  <label>Type de marchandise *<select id="qGoods" required><option value="">Choisir…</option><option>Colis / effets personnels</option><option>Pièces automobiles</option><option>Pneumatiques</option><option>Véhicule</option><option>Matériaux de construction</option><option>Plastiques et emballages</option><option>Fournitures électriques</option><option>Matériel / équipement industriel</option><option>Marchandises commerciales</option><option>Autre</option></select></label>
+  <label>Poids ou volume estimé<input id="qSize" placeholder="Ex. : 120 kg, 2 m³, 1 véhicule"></label>
+  <label class="full">Description et informations utiles<textarea id="qDetails" rows="4" maxlength="1500" placeholder="Décrivez la marchandise, les dimensions, l'adresse de livraison souhaitée, etc."></textarea></label>
+  <div class="location-box full"><div><b>📍 Ajouter ma position GPS (facultatif)</b><small>Avec votre autorisation, votre navigateur peut partager vos coordonnées pour aider à préciser le lieu de prise en charge.</small></div><button type="button" class="btn outline small" id="locationBtn">Utiliser ma position</button><input id="qLocation" type="text" readonly placeholder="Aucune position partagée"></div>
+  <label class="check full"><input type="checkbox" id="qConsent" required> J'accepte que mes informations soient utilisées pour répondre à cette demande. *</label>
+  <button class="btn navy full" type="submit">Envoyer ma demande <span>→</span></button>
+ </form><div id="quoteMessage" class="feedback" aria-live="polite"></div>
+ <datalist id="worldCities"><option>Shanghai</option><option>Guangzhou</option><option>Shenzhen</option><option>Yiwu</option><option>Beijing</option><option>Hong Kong</option><option>Abidjan</option><option>Dakar</option><option>Lagos</option><option>Accra</option><option>Nairobi</option><option>Johannesburg</option><option>Casablanca</option><option>Cairo</option><option>Paris</option><option>Marseille</option><option>Lyon</option><option>London</option><option>Rotterdam</option><option>Hamburg</option><option>Dubai</option><option>Istanbul</option><option>New York</option><option>Los Angeles</option><option>Toronto</option><option>São Paulo</option><option>Buenos Aires</option><option>Mumbai</option><option>Delhi</option><option>Singapore</option><option>Tokyo</option><option>Seoul</option><option>Sydney</option></datalist>
+</section>
+
+<section id="suivi" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">INFORMATIONS D'EXPÉDITION</span><h1>Suivre votre colis</h1><p class="lead">Saisissez le numéro communiqué par ST BAMBA LOGISTIQUE.</p>
+ <form id="trackForm" class="track-form"><input id="trackCode" required placeholder="Ex. : STB-2026-0001" aria-label="Numéro de suivi"><button class="btn navy">Rechercher</button></form>
+ <div id="trackResult" class="track-result" aria-live="polite"><div class="empty-state">📦<b>Votre suivi apparaîtra ici</b><span>Entrez votre numéro de suivi pour consulter les dernières informations.</span></div></div>
+</section>
+
+<section id="client" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">VOTRE ESPACE</span><h1>Espace client</h1><p class="lead">Retrouvez vos demandes et expéditions avec l'un des identifiants utilisés lors de votre demande.</p>
+ <form id="clientForm" class="inline-form"><label for="clientIdentifier">Nom, adresse e-mail, téléphone, WhatsApp ou numéro de suivi</label><input id="clientIdentifier" required placeholder="Saisissez un identifiant"><button class="btn navy">Consulter</button></form>
+ <div id="clientResult" class="result-list" aria-live="polite"></div>
+ <div class="info-box"><b>À propos de l'espace client</b><p>Cette version est une maquette locale. La création de comptes, les mots de passe, les documents privés et la synchronisation multi-appareils nécessitent un serveur sécurisé avant l'ouverture au public.</p></div>
+</section>
+
+<section id="admin" class="page panel">
+ <div id="adminLoginBox" class="private-calculator"><h2>Connexion administrateur</h2><p>Accès réservé à l'administrateur ST BAMBA LOGISTIQUE.</p><form id="adminLoginForm" class="form-grid"><label>E-mail administrateur<input id="adminEmail" type="email" required autocomplete="username"></label><label>Mot de passe<input id="adminPassword" type="password" required autocomplete="current-password"></label><button class="btn navy full">Se connecter</button></form><div id="loginMessage" class="feedback" aria-live="polite"></div></div>
+ <div id="adminWorkspace" hidden><button type="button" class="btn outline small" id="adminLogout">Se déconnecter</button>
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">OUTIL INTERNE — CONNEXION REQUISE</span><div class="admin-title-row"><h1>Gestion des expéditions</h1><button type="button" class="btn outline" id="notificationBell">🔔 Notifications <span id="notificationCount" class="notification-count">0</span></button></div><div id="notificationInbox" class="notification-inbox" hidden></div>
+ <div class="warning"><b>Mode démonstration non sécurisé.</b> Cette page n'est pas protégée et les données restent sur cet appareil. Ne l'utilisez pas pour gérer de vrais clients et ne publiez pas cet espace avant la mise en place d'une authentification côté serveur.</div>
+ <section class="private-calculator supplier-private"><h2>Carnet fournisseurs — espace interne</h2><p>Coordonnées, prix reçus et notes de négociation. Ces informations ne sont pas affichées dans l'espace client de cette maquette.</p><form id="supplierForm" class="form-grid"><label>Nom du fournisseur<input id="supplierName" required placeholder="Entreprise / contact"></label><label>Plateforme / pays<input id="supplierPlatform" placeholder="Made-in-China, Chine…"></label><label>E-mail fournisseur<input id="supplierEmail" type="email" placeholder="contact@... "></label><label>Téléphone / WhatsApp fournisseur<input id="supplierPhone" placeholder="Indicatif international"></label><label>Produit / référence<input id="supplierProduct" placeholder="Produit recherché"></label><label>Prix d'achat communiqué (€)<input id="supplierPrice" type="number" min="0" step="0.01" placeholder="0,00"></label><label class="full">Notes privées de négociation<textarea id="supplierNotes" rows="3" placeholder="Prix négocié, MOQ, délais, conditions, livraison, documents à vérifier…"></textarea></label><button class="btn navy full">Enregistrer le fournisseur</button></form><div id="supplierList"></div> </div>\n</section>
+ <h2>Créer une expédition</h2>
+ <form id="shipmentForm" class="form-grid">
+  <label>Nom du client *<input id="sCustomer" required maxlength="100"></label><label>E-mail du client<input id="sEmail" type="email"></label><label>Téléphone<input id="sPhone" maxlength="40" placeholder="+225…"></label><label>WhatsApp<input id="sWhatsapp" maxlength="40" placeholder="+225…"></label><label class="full">Adresse de livraison<input id="sAddress" maxlength="250" placeholder="Adresse complète du destinataire"></label>
+  <label>Numéro de suivi *<input id="sCode" required placeholder="STB-2026-0001"></label><label>Mode de transport<select id="sMode"><option>Maritime</option><option>Aérien</option><option>Routier</option><option>Véhicule</option></select></label>
+  <label>Pays de départ<select id="sFromCountry"></select></label><label>Ville de départ<input id="sFromCity" placeholder="Ville"></label>
+  <label>Pays de destination<select id="sToCountry"></select></label><label>Ville de destination<input id="sToCity" placeholder="Ville"></label>
+  <label>Marchandise<input id="sGoods" placeholder="Ex. : pièces automobiles"></label><label>Statut initial<select id="sStatus"></select></label><label>Dernière localisation connue<input id="sLastLocation" placeholder="Ex. : port de Singapour"></label><label>Date estimée d’arrivée<input id="sEta" type="datetime-local"></label><label>Transporteur / partenaire<input id="sCarrier" placeholder="Nom du transporteur"></label>
+  <label class="full">Note visible au client<textarea id="sNote" rows="2" maxlength="500" placeholder="Information utile sur l'expédition"></textarea></label>
+  <div class="full private-calculator"><h2>Calculateur privé de devis — visible uniquement dans Gestion</h2><p>Les coûts fournisseur et ta marge restent dans cet espace interne. Seul le prix final est destiné au client.</p><div class="form-grid"><label>Prix fournisseur (€)<input id="costSupplier" type="number" min="0" step="0.01" value="0"></label><label>Transport (€)<input id="costTransport" type="number" min="0" step="0.01" value="0"></label><label>Douane et taxes (€)<input id="costCustoms" type="number" min="0" step="0.01" value="0"></label><label>Assurance (€)<input id="costInsurance" type="number" min="0" step="0.01" value="0"></label><label>Livraison locale (€)<input id="costLastMile" type="number" min="0" step="0.01" value="0"></label><label>Frais bancaires (€)<input id="costBank" type="number" min="0" step="0.01" value="0"></label><label>Autres frais (€)<input id="costOther" type="number" min="0" step="0.01" value="0"></label><label>Marge souhaitée (€)<input id="costMargin" type="number" min="0" step="0.01" value="0"></label><label>Remise éventuelle (€)<input id="costDiscount" type="number" min="0" step="0.01" value="0"></label></div><div class="calculator-result"><b>Coût total interne : <span id="internalCost">0,00 €</span></b><b>Prix final à proposer : <span id="clientPrice">0,00 €</span></b><label>Modalité de paiement proposée<select id="quotePaymentPlan"><option value="full">Paiement intégral</option><option value="deposit50">Acompte de 50 %, solde avant expédition</option><option value="custom">Acompte personnalisé</option></select></label><label id="customDepositWrap" hidden>Pourcentage de l'acompte<input id="customDeposit" type="number" min="1" max="99" value="50"></label><button type="button" class="btn navy small" id="saveQuotePrice">Enregistrer le calcul privé</button><button type="button" class="btn gold small" id="publishQuote">Préparer le devis client</button><small>Le calcul et la marge restent internes. Le devis préparé affiche au client uniquement le prix final et les modalités dans cette maquette locale. Aucun e-mail ni paiement réel n'est envoyé.</small></div></div>
+  <button class="btn navy full">Créer l'expédition</button>
+ </form><div id="adminMessage" class="feedback" aria-live="polite"></div>
+ <div class="list-head"><h2>Expéditions enregistrées</h2><button class="btn outline small" id="exportBtn" type="button">Exporter CSV</button></div>
+ <div id="shipmentList" class="shipment-list"></div>
+ <h2>Demandes de devis reçues</h2><div id="quoteList" class="shipment-list"></div>
+ <section class="private-calculator"><h2>Centre de paiements — suivi interne</h2><p>Les moyens ci-dessous sont des options envisagées, pas des connexions actives.</p><div class="form-grid"><label>Pays du client<select id="paymentCountry"><option>Côte d’Ivoire</option><option>Sénégal</option><option>Mali</option><option>Cameroun</option><option>Ghana</option><option>Kenya</option><option>France</option><option>Autre pays</option></select></label><label>Moyen de paiement envisagé<select id="paymentMethod"><option>Orange Money</option><option>Wave</option><option>MTN Mobile Money</option><option>Moov Money</option><option>Visa / Mastercard</option><option>Virement bancaire SEPA</option><option>Apple Pay / Google Pay</option><option>PayPal</option><option>Autre moyen local</option></select></label><label>Référence de devis<input id="paymentQuoteRef" placeholder="DEV-..."></label><label>Montant attendu (€)<input id="paymentAmount" type="number" min="0" step="0.01"></label><label>État constaté<select id="paymentState"><option>À régler</option><option>Acompte reçu — à vérifier</option><option>Paiement reçu — à vérifier</option><option>Confirmé par le prestataire</option><option>Remboursé</option></select></label><button type="button" class="btn navy full" id="savePaymentRecord">Enregistrer le suivi (sans encaissement)</button></div><div id="paymentRecords"></div></section>
+ <section class="private-calculator"><h2>À propos — guide privé de l’administrateur</h2><p>Guide interne pour comprendre les outils. Cette rubrique doit rester réservée à l’administrateur.</p><details><summary>Gestion des demandes et des clients</summary><p>Les demandes reçues s’affichent dans Gestion. Sélectionne une demande pour préparer le calcul. Recherche par nom, e-mail, téléphone, WhatsApp ou numéro de suivi dans la maquette.</p></details><details><summary>Fournisseurs et négociation</summary><p>Le carnet fournisseurs sert à noter les coordonnées, prix communiqués, quantités minimales, délais, conditions, documents et notes privées.</p></details><details><summary>Calcul des devis et marge</summary><p>Additionne prix fournisseur, transport, douane/taxes, assurance, livraison locale, frais bancaires et autres frais. Ajoute la marge puis retire une éventuelle remise. Vérifie les taux de change, taxes et frais réels avant validation.</p></details><details><summary>Devis client et échéancier</summary><p>Enregistre le calcul privé puis prépare le devis client. Le client ne doit voir que le prix final, la devise, la validité, les conditions, l’acompte et le solde. L’acompte de 50 % est un exemple à adapter au contrat.</p></details><details><summary>Paiements et reversements</summary><p>Mobile money, cartes, virements et portefeuilles numériques doivent être activés pays par pays via un prestataire agréé qui accepte ton entreprise et peut reverser les fonds sur ton compte professionnel en France. Ne confirme jamais un paiement sur une simple capture d’écran : attends la confirmation serveur du prestataire.</p></details><details><summary>Suivi et notifications</summary><p>Les positions et dates estimées de cette maquette sont saisies manuellement. Le GPS transporteur et les notifications e-mail, SMS ou téléphone nécessitent un serveur et des API.</p></details><details><summary>Sécurité et confidentialité</summary><p>Cette maquette locale n’est pas sécurisée pour de vraies données. Avant publication : authentification, rôles séparés, autorisations côté serveur, base de données, sauvegardes, HTTPS et journal d’audit. Les coûts, marges et échanges fournisseur ne doivent jamais être transmis au compte client.</p></details></section>
+ </div>
+</section>
+
+<section id="contact" class="page panel">
+ <button class="return" data-page="accueil">← Retour à l'accueil</button><span class="eyebrow-dark">RESTONS EN CONTACT</span><h1>Contacter ST BAMBA LOGISTIQUE</h1><p class="lead">Une question sur une expédition ou un projet ? Envoyez-nous les informations nécessaires via la demande de devis.</p>
+ <div class="contact-grid"><div><span>✉️</span><b>Demande en ligne</b><p>Décrivez votre besoin et votre itinéraire.</p><button class="btn navy" data-page="devis">Faire une demande</button></div><div><span>📍</span><b>Zone de service</b><p>Monde entier, sous réserve de confirmation des itinéraires et partenaires disponibles.</p></div><div><span>🛡️</span><b>Transparence</b><p>Les tarifs, délais, formalités et conditions sont confirmés avant validation.</p></div></div>
+ <p class="demo-note">Les coordonnées téléphoniques, l'adresse professionnelle et les horaires seront ajoutés lorsque les informations officielles seront disponibles.</p>
+</section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="assistant">
+ <button class="assistant-toggle" id="assistantToggle" aria-expanded="false"><span class="mini-logo">S<span>T</span></span><span>Besoin d'aide ?</span></button>
+ <section class="assistant-panel" id="assistantPanel" hidden><div class="assistant-head"><span class="mini-logo">S<span>T</span></span><div><b>ST BAMBA LOGISTIQUE</b><small>Assistant d'information</small></div><button id="assistantClose" aria-label="Fermer">×</button></div>
+ <div class="assistant-messages" id="assistantMessages"><p class="bot-message">Bonjour ! Je peux vous orienter vers le suivi, les services ou une demande de devis. Les réponses de cette maquette sont prédéfinies.</p><div class="quick-questions"><button data-question="Comment suivre mon colis ?">Suivre un colis</button><button data-question="Comment demander un devis ?">Demander un devis</button><button data-question="Quels sont vos services ?">Vos services</button></div></div>
+ <form id="assistantForm"><input id="assistantInput" required placeholder="Votre question…"><button>Envoyer</button></form></section>
+</div>
+<footer><div><strong>ST BAMBA LOGISTIQUE</strong><span>Votre confiance, notre priorité.</span></div><small>© <span id="year"></span> ST BAMBA LOGISTIQUE — Tous droits réservés.</small><small>Maquette fonctionnelle — prestations et itinéraires à confirmer.</small></footer>
+<script>
+const $ = id => document.getElementById(id);
+const pages = [...document.querySelectorAll('.page')];
+const countries = [
+["Afghanistan","AF"],
+["Afrique du Sud","ZA"],
+["Albanie","AL"],
+["Algérie","DZ"],
+["Allemagne","DE"],
+["Andorre","AD"],
+["Angola","AO"],
+["Anguilla","AI"],
+["Antarctique","AQ"],
+["Antigua-et-Barbuda","AG"],
+["Arabie saoudite","SA"],
+["Argentine","AR"],
+["Arménie","AM"],
+["Aruba","AW"],
+["Australie","AU"],
+["Autriche","AT"],
+["Azerbaïdjan","AZ"],
+["Bahamas","BS"],
+["Bahreïn","BH"],
+["Bangladesh","BD"],
+["Barbade","BB"],
+["Belgique","BE"],
+["Belize","BZ"],
+["Bermudes","BM"],
+["Bhoutan","BT"],
+["Biélorussie","BY"],
+["Bolivie","BO"],
+["Bosnie-Herzégovine","BA"],
+["Botswana","BW"],
+["Brunei","BN"],
+["Brésil","BR"],
+["Bulgarie","BG"],
+["Burkina Faso","BF"],
+["Burundi","BI"],
+["Bénin","BJ"],
+["Cambodge","KH"],
+["Cameroun","CM"],
+["Canada","CA"],
+["Cap-Vert","CV"],
+["Chili","CL"],
+["Chine","CN"],
+["Chypre","CY"],
+["Colombie","CO"],
+["Comores","KM"],
+["Congo-Brazzaville","CG"],
+["Congo-Kinshasa","CD"],
+["Corée du Nord","KP"],
+["Corée du Sud","KR"],
+["Costa Rica","CR"],
+["Croatie","HR"],
+["Cuba","CU"],
+["Curaçao","CW"],
+["Côte d’Ivoire","CI"],
+["Danemark","DK"],
+["Djibouti","DJ"],
+["Dominique","DM"],
+["Espagne","ES"],
+["Estonie","EE"],
+["Eswatini","SZ"],
+["Fidji","FJ"],
+["Finlande","FI"],
+["France","FR"],
+["Gabon","GA"],
+["Gambie","GM"],
+["Ghana","GH"],
+["Gibraltar","GI"],
+["Grenade","GD"],
+["Groenland","GL"],
+["Grèce","GR"],
+["Guadeloupe","GP"],
+["Guam","GU"],
+["Guatemala","GT"],
+["Guernesey","GG"],
+["Guinée","GN"],
+["Guinée équatoriale","GQ"],
+["Guinée-Bissau","GW"],
+["Guyana","GY"],
+["Guyane française","GF"],
+["Géorgie","GE"],
+["Géorgie du Sud-et-les Îles Sandwich du Sud","GS"],
+["Haïti","HT"],
+["Honduras","HN"],
+["Hongrie","HU"],
+["Inde","IN"],
+["Indonésie","ID"],
+["Irak","IQ"],
+["Iran","IR"],
+["Irlande","IE"],
+["Islande","IS"],
+["Israël","IL"],
+["Italie","IT"],
+["Jamaïque","JM"],
+["Japon","JP"],
+["Jersey","JE"],
+["Jordanie","JO"],
+["Kazakhstan","KZ"],
+["Kenya","KE"],
+["Kirghizstan","KG"],
+["Kiribati","KI"],
+["Koweït","KW"],
+["La Réunion","RE"],
+["Laos","LA"],
+["Lesotho","LS"],
+["Lettonie","LV"],
+["Liban","LB"],
+["Liberia","LR"],
+["Libye","LY"],
+["Liechtenstein","LI"],
+["Lituanie","LT"],
+["Luxembourg","LU"],
+["Macédoine du Nord","MK"],
+["Madagascar","MG"],
+["Malaisie","MY"],
+["Malawi","MW"],
+["Maldives","MV"],
+["Mali","ML"],
+["Malte","MT"],
+["Maroc","MA"],
+["Martinique","MQ"],
+["Maurice","MU"],
+["Mauritanie","MR"],
+["Mayotte","YT"],
+["Mexique","MX"],
+["Micronésie","FM"],
+["Moldavie","MD"],
+["Monaco","MC"],
+["Mongolie","MN"],
+["Montserrat","MS"],
+["Monténégro","ME"],
+["Mozambique","MZ"],
+["Myanmar (Birmanie)","MM"],
+["Namibie","NA"],
+["Nauru","NR"],
+["Nicaragua","NI"],
+["Niger","NE"],
+["Nigeria","NG"],
+["Niue","NU"],
+["Norvège","NO"],
+["Nouvelle-Calédonie","NC"],
+["Nouvelle-Zélande","NZ"],
+["Népal","NP"],
+["Oman","OM"],
+["Ouganda","UG"],
+["Ouzbékistan","UZ"],
+["Pakistan","PK"],
+["Palaos","PW"],
+["Panama","PA"],
+["Papouasie-Nouvelle-Guinée","PG"],
+["Paraguay","PY"],
+["Pays-Bas","NL"],
+["Pays-Bas caribéens","BQ"],
+["Philippines","PH"],
+["Pologne","PL"],
+["Polynésie française","PF"],
+["Porto Rico","PR"],
+["Portugal","PT"],
+["Pérou","PE"],
+["Qatar","QA"],
+["R.A.S. chinoise de Hong Kong","HK"],
+["R.A.S. chinoise de Macao","MO"],
+["Roumanie","RO"],
+["Royaume-Uni","GB"],
+["Russie","RU"],
+["Rwanda","RW"],
+["République centrafricaine","CF"],
+["République dominicaine","DO"],
+["Sahara occidental","EH"],
+["Saint-Barthélemy","BL"],
+["Saint-Christophe-et-Niévès","KN"],
+["Saint-Marin","SM"],
+["Saint-Martin","MF"],
+["Saint-Martin (partie néerlandaise)","SX"],
+["Saint-Pierre-et-Miquelon","PM"],
+["Saint-Vincent-et-les Grenadines","VC"],
+["Sainte-Hélène","SH"],
+["Sainte-Lucie","LC"],
+["Salvador","SV"],
+["Samoa","WS"],
+["Samoa américaines","AS"],
+["Sao Tomé-et-Principe","ST"],
+["Serbie","RS"],
+["Seychelles","SC"],
+["Sierra Leone","SL"],
+["Singapour","SG"],
+["Slovaquie","SK"],
+["Slovénie","SI"],
+["Somalie","SO"],
+["Soudan","SD"],
+["Soudan du Sud","SS"],
+["Sri Lanka","LK"],
+["Suisse","CH"],
+["Suriname","SR"],
+["Suède","SE"],
+["Svalbard et Jan Mayen","SJ"],
+["Syrie","SY"],
+["Sénégal","SN"],
+["Tadjikistan","TJ"],
+["Tanzanie","TZ"],
+["Taïwan","TW"],
+["Tchad","TD"],
+["Tchéquie","CZ"],
+["Terres australes françaises","TF"],
+["Territoire britannique de l’océan Indien","IO"],
+["Territoires palestiniens","PS"],
+["Thaïlande","TH"],
+["Timor oriental","TL"],
+["Togo","TG"],
+["Tokelau","TK"],
+["Tonga","TO"],
+["Trinité-et-Tobago","TT"],
+["Tunisie","TN"],
+["Turkménistan","TM"],
+["Turquie","TR"],
+["Tuvalu","TV"],
+["Ukraine","UA"],
+["Uruguay","UY"],
+["Vanuatu","VU"],
+["Venezuela","VE"],
+["Viêt Nam","VN"],
+["Wallis-et-Futuna","WF"],
+["Yémen","YE"],
+["Zambie","ZM"],
+["Zimbabwe","ZW"],
+["Égypte","EG"],
+["Émirats arabes unis","AE"],
+["Équateur","EC"],
+["Érythrée","ER"],
+["État de la Cité du Vatican","VA"],
+["États-Unis","US"],
+["Éthiopie","ET"],
+["Île Bouvet","BV"],
+["Île Christmas","CX"],
+["Île de Man","IM"],
+["Île Norfolk","NF"],
+["Îles Caïmans","KY"],
+["Îles Cocos","CC"],
+["Îles Cook","CK"],
+["Îles Féroé","FO"],
+["Îles Heard-et-MacDonald","HM"],
+["Îles Malouines","FK"],
+["Îles Mariannes du Nord","MP"],
+["Îles Marshall","MH"],
+["Îles mineures éloignées des États-Unis","UM"],
+["Îles Pitcairn","PN"],
+["Îles Salomon","SB"],
+["Îles Turques-et-Caïques","TC"],
+["Îles Vierges britanniques","VG"],
+["Îles Vierges des États-Unis","VI"],
+["Îles Åland","AX"]
+];
+const statuses=["En attente","Commande enregistrée","Marchandise récupérée","En préparation","Expédiée","En transit","Retardée","En cours de dédouanement","Bloquée en douane","Arrivée au pays de destination","En cours de livraison","Livrée","Livraison échouée","Annulée","Retournée à l’expéditeur"];
+const keys={ship:"stb_shipments_v2",quotes:"stb_quotes_v2",notifications:"stb_notifications_v1",suppliers:"stb_suppliers_v1"};
+const safeRead=k=>{try{return JSON.parse(localStorage.getItem(k)||"[]")}catch{return []}};
+const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function notify(msg){const t=$("toast");if(t){t.textContent=msg;t.classList.add("show");clearTimeout(notify.timer);notify.timer=setTimeout(()=>t.classList.remove("show"),3000);}}
+function addNotification(title,body){const n=safeRead(keys.notifications);n.unshift({id:Date.now()+Math.random(),title,body,date:getDate(),read:false});save(keys.notifications,n);renderNotifications();}
+function renderNotifications(){const n=safeRead(keys.notifications),unread=n.filter(x=>!x.read).length;const count=$("notificationCount"),box=$("notificationInbox");if(count)count.textContent=unread;if(box)box.innerHTML=n.length?n.map(x=>`<article class="notification-item ${x.read?"read":"unread"}"><b>${esc(x.title)}</b><p>${esc(x.body)}</p><small>${esc(x.date)}</small><button type="button" class="btn outline small" data-read-notice="${x.id}">${x.read?"Lu":"Marquer comme lu"}</button></article>`).join(""):'<p class="empty-state">Aucune notification.</p>';}
+function euro(n){return (Number(n)||0).toLocaleString("fr-FR",{style:"currency",currency:"EUR"});}
+function calculateQuote(){const ids=["costSupplier","costTransport","costCustoms","costInsurance","costLastMile","costBank","costOther","costMargin","costDiscount"];const v=ids.map(id=>Number($(id)?.value)||0);const cost=v[0]+v[1]+v[2]+v[3]+v[4]+v[5]+v[6],price=Math.max(0,cost+v[7]-v[8]);if($("internalCost"))$("internalCost").textContent=euro(cost);if($("clientPrice"))$("clientPrice").textContent=euro(price);return {cost,price,margin:v[7]-v[8],supplier:v[0],transport:v[1],customs:v[2],insurance:v[3],lastMile:v[4],bank:v[5],other:v[6],discount:v[8]};}
+function fillCountries(id){const el=$(id);el.innerHTML='<option value="">Choisir un pays…</option>'+countries.map(c=>`<option>${c[0]}</option>`).join("");}
+["qFromCountry","qToCountry","sFromCountry","sToCountry"].forEach(fillCountries);
+$("sStatus").innerHTML=statuses.map(s=>`<option>${s}</option>`).join("");
+function showPage(id){const target=$(id);if(!target)return;pages.forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===id));$("mainNav").classList.remove("open");$("menuToggle").setAttribute("aria-expanded","false");window.scrollTo({top:0,behavior:"smooth"});if(id==="admin"){if(serverAdmin)loadServerAdmin();}if(id==="client")$("clientIdentifier").focus({preventScroll:true});if(id==="admin"){renderNotifications();calculateQuote();}}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$("menuToggle").addEventListener("click",()=>{$("mainNav").classList.toggle("open");$("menuToggle").setAttribute("aria-expanded",$("mainNav").classList.contains("open"));});
+$("year").textContent=new Date().getFullYear();
+
+function statusClass(s){if(["Livrée"].includes(s))return "done";if(["Annulée","Livraison échouée","Bloquée en douane","Retournée à l’expéditeur"].includes(s))return "alert";if(["En transit","Expédiée","Arrivée au pays de destination","En cours de livraison"].includes(s))return "moving";return "pending";}
+function timeline(item){const idx=statuses.indexOf(item.status);const history=item.history||[{status:item.status,date:item.updated||"Date non précisée",note:item.note||""}];return `<div class="timeline">${history.map((h,i)=>`<div class="timeline-row ${i===history.length-1?"current":""}"><span class="dot ${statusClass(h.status)}"></span><div><b>${esc(h.status)}</b><small>${esc(h.date)}</small>${h.note?`<p>${esc(h.note)}</p>`:""}</div></div>`).join("")}</div>`;}
+function shipmentCard(x,admin=false){return `<article class="shipment-card"><div class="shipment-top"><div><small>NUMÉRO DE SUIVI</small><b>${esc(x.code)}</b></div><span class="badge ${statusClass(x.status)}">${esc(x.status)}</span></div><div class="route"><div><small>DÉPART</small><b>${esc([x.fromCity,x.fromCountry].filter(Boolean).join(", ")||x.origin||"Non précisé")}</b></div><span>→</span><div><small>DESTINATION</small><b>${esc([x.toCity,x.toCountry].filter(Boolean).join(", ")||x.destination||"Non précisée")}</b></div></div><p class="shipment-meta">${esc(x.mode||"Transport")} · ${esc(x.goods||"Marchandise non précisée")} · Mise à jour : ${esc(x.updated||"—")}</p>${x.lastLocation?`<p class="shipment-meta">📍 Dernière localisation : ${esc(x.lastLocation)}</p>`:""}${x.eta?`<p class="shipment-meta">🕒 Arrivée estimée : ${esc(new Date(x.eta).toLocaleString("fr-FR"))}</p>`:""}${x.carrier?`<p class="shipment-meta">Transporteur : ${esc(x.carrier)}</p>`:""}${x.note?`<p class="shipment-note">${esc(x.note)}</p>`:""}${admin?`<div class="admin-actions"><label>Modifier le statut<select data-status-for="${esc(x.code)}">${statuses.map(s=>`<option ${s===x.status?"selected":""}>${s}</option>`).join("")}</select></label><label>Note client<input data-note-for="${esc(x.code)}" maxlength="500" value="${esc(x.note||"")}" placeholder="Ajouter une information"></label><label>Dernière localisation<input data-location-for="${esc(x.code)}" value="${esc(x.lastLocation||"")}" placeholder="Position connue"></label><label>Arrivée estimée<input type="datetime-local" data-eta-for="${esc(x.code)}" value="${esc(x.eta||"")}"></label><label>Transporteur<input data-carrier-for="${esc(x.code)}" value="${esc(x.carrier||"")}" placeholder="Transporteur"></label><button class="btn navy small" data-update="${esc(x.code)}">Enregistrer la mise à jour</button><button class="btn danger small" data-delete="${esc(x.code)}">Supprimer</button></div>`:""}${admin?"":`<details><summary>Voir les étapes du suivi</summary>${timeline(x)}</details>`}</article>`;}
+function renderTrack(code,target){const item=safeRead(keys.ship).find(x=>x.code.toUpperCase()===code.trim().toUpperCase());if(!item){target.innerHTML='<div class="empty-state">🔎<b>Expédition introuvable</b><span>Vérifiez le numéro de suivi ou contactez ST BAMBA LOGISTIQUE.</span></div>';return;}target.innerHTML=shipmentCard(item,false)+timeline(item);}
+$("trackForm").addEventListener("submit",async e=>{e.preventDefault();const code=$("trackCode").value.trim().toUpperCase();$("trackResult").textContent="Recherche du suivi…";try{const r=await fetch(`/api/track/${encodeURIComponent(code)}`);const x=await r.json();if(!r.ok)throw new Error(x.error||"Suivi introuvable");const hist=(x.events||[]).map(ev=>({status:ev.status,date:new Date(ev.event_at).toLocaleString("fr-FR"),note:[ev.location,ev.note].filter(Boolean).join(" — ")}));const item={code:x.tracking_code,status:x.status,fromCity:x.origin,toCity:x.destination,carrier:x.carrier,lastLocation:x.last_location,eta:x.eta,history:hist};$("trackResult").innerHTML=shipmentCard(item,false)+timeline(item);}catch(err){$("trackResult").textContent=err.message;}});
+function getDate(){return new Date().toLocaleString("fr-FR",{dateStyle:"short",timeStyle:"short"});}
+$("quoteForm").addEventListener("submit",async e=>{e.preventDefault();if(!$("qConsent").checked){$("quoteMessage").textContent="Veuillez accepter l’utilisation de vos informations.";return;}const body={name:$("qName").value.trim(),email:$("qEmail").value.trim(),phone:$("qPhone").value.trim(),whatsapp:$("qWhatsapp").value.trim(),deliveryAddress:$("qAddress").value.trim(),mode:$("qMode").value,fromCountry:$("qFromCountry").value,fromCity:$("qFromCity").value.trim(),toCountry:$("qToCountry").value,toCity:$("qToCity").value.trim(),goods:$("qGoods").value,category:$("qGoods").value,size:$("qSize").value.trim(),details:$("qDetails").value.trim(),location:$("qLocation").value};$("quoteMessage").textContent="Envoi de votre demande…";try{const r=await fetch("/api/quote-requests",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});const out=await r.json();if(!r.ok)throw new Error(out.error||"Envoi impossible");$("quoteMessage").textContent=`Votre demande a bien été reçue. Référence : ${out.id}. Notre équipe étudiera votre besoin et vous recontactera.`;$("quoteForm").reset();}catch(err){$("quoteMessage").textContent=err.message;}});
+let selectedQuoteId=null;
+function renderAdmin(){const items=safeRead(keys.ship);$("shipmentList").innerHTML=items.length?items.map(x=>shipmentCard(x,true)).join(""):'<p class="empty-state">Aucune expédition créée sur cet appareil.</p>';const qs=safeRead(keys.quotes);$("quoteList").innerHTML=qs.length?qs.map(q=>`<article class="quote-card"><b>${esc(q.id)} — ${esc(q.name)}</b><span>${esc(q.email)} · Tél. ${esc(q.phone)} · WhatsApp ${esc(q.whatsapp||"—")}</span><p>Adresse demandée : ${esc(q.address||"Non renseignée")}</p><p>${esc(q.mode)} · ${esc(q.goods)} · ${esc(q.size)}</p><p>${esc(q.fromCity)}, ${esc(q.fromCountry)} → ${esc(q.toCity)}, ${esc(q.toCountry)}</p><small>${esc(q.date)} · ${esc(q.status||"Nouvelle demande")}</small><p>${esc(q.details)}</p>${q.location?`<p>Position : ${esc(q.location)}</p>`:""}<p><b>Prix proposé enregistré :</b> ${q.clientPrice!=null?esc(euro(q.clientPrice)):"Non défini"}</p><p><b>Devis client :</b> ${q.published?"Préparé dans l’espace client":"Non préparé"} ${q.paymentPlan?"· "+esc(q.paymentPlan.label):""}</p><button type="button" class="btn outline small" data-load-quote="${esc(q.id)}">Sélectionner pour préparer le devis</button></article>`).join(""):'<p class="empty-state">Aucune demande de devis enregistrée.</p>';const suppliers=safeRead(keys.suppliers);$("supplierList").innerHTML=suppliers.length?suppliers.map(v=>`<article class="quote-card"><b>${esc(v.name)}</b><p>${esc(v.platform)} · ${esc(v.product)}</p><p>${esc(v.email)} · ${esc(v.phone)}</p><p>Prix communiqué : ${esc(euro(v.price))}</p><small>${esc(v.date)}</small><p>${esc(v.notes)}</p></article>`).join(""):'<p class="empty-state">Aucun fournisseur enregistré.</p>';renderNotifications();}
+$("shipmentList").addEventListener("click",e=>{const code=e.target.dataset.update;if(code){const all=safeRead(keys.ship);const x=all.find(i=>i.code===code);if(!x)return;const newStatus=document.querySelector(`[data-status-for="${CSS.escape(code)}"]`).value;const note=document.querySelector(`[data-note-for="${CSS.escape(code)}"]`).value.trim();const loc=document.querySelector(`[data-location-for="${CSS.escape(code)}"]`).value.trim();const eta=document.querySelector(`[data-eta-for="${CSS.escape(code)}"]`).value;const carrier=document.querySelector(`[data-carrier-for="${CSS.escape(code)}"]`).value.trim();x.status=newStatus;x.note=note;x.lastLocation=loc;x.eta=eta;x.carrier=carrier;x.updated=getDate();x.history=x.history||[];x.history.push({status:newStatus,date:x.updated,note});save(keys.ship,all);addNotification("Mise à jour du colis",`${code} : ${newStatus}`);notify("Statut mis à jour.");renderAdmin();}const del=e.target.dataset.delete;if(del&&confirm(`Supprimer l'expédition ${del} de cette maquette ?`)){save(keys.ship,safeRead(keys.ship).filter(x=>x.code!==del));renderAdmin();notify("Expédition supprimée.");}});
+$("clientForm").addEventListener("submit",e=>{e.preventDefault();const raw=$("clientIdentifier").value.trim(),term=raw.toLowerCase(),digits=raw.replace(/\D/g,"");const match=(x)=>[x.customer,x.name,x.email,x.phone,x.whatsapp,x.code].some(v=>{const z=String(v||"").toLowerCase();return z===term||(digits.length>=6&&String(v||"").replace(/\D/g,"").includes(digits));});const ships=safeRead(keys.ship).filter(match),quotes=safeRead(keys.quotes).filter(match);const shipHtml=ships.length?`<h2>Mes expéditions</h2>${ships.map(x=>shipmentCard(x,false)).join("")}`:'<p class="empty-state">Aucune expédition associée à cet identifiant.</p>';const quoteHtml=quotes.length?`<h2>Mes demandes</h2>${quotes.map(q=>`<article class="quote-card"><b>${esc(q.id)}</b><p>${esc(q.mode)} · ${esc(q.fromCity)} → ${esc(q.toCity)}</p><small>Demande enregistrée le ${esc(q.date)}</small>${q.published?`<div class="calculator-result"><b>Votre devis : ${esc(euro(q.clientPrice))}</b><p>${esc(q.paymentPlan?.label||"Modalité à confirmer")}</p>${q.paymentPlan?.deposit?`<p>Acompte demandé : ${esc(euro(q.paymentPlan.deposit))} · Solde : ${esc(euro(q.clientPrice-q.paymentPlan.deposit))}</p>`:""}<p>Pour payer, ST BAMBA LOGISTIQUE vous communiquera un moyen de paiement sécurisé après activation du service.</p></div>`:"<p>Votre demande est en cours d’étude. Le devis apparaîtra ici après préparation.</p>"}</article>`).join("")}`:"";$("clientResult").innerHTML=shipHtml+quoteHtml;});
+
+
+$("quotePaymentPlan")?.addEventListener("change",()=>{$("customDepositWrap").hidden=$("quotePaymentPlan").value!=="custom";});
+$("publishQuote")?.addEventListener("click",async()=>{if(!serverAdmin){notify("Connectez-vous comme administrateur.");return;}if(!selectedQuoteId){notify("Sélectionnez une demande reçue dans la liste.");return;}const calc=calculateQuote();if(calc.price<=0){notify("Le prix final doit être supérieur à zéro.");return;}const mode=$("quotePaymentPlan").value;let pct=mode==="full"?100:mode==="deposit50"?50:Math.min(99,Math.max(1,Number($("customDeposit").value)||50));const cents=n=>Math.round(Number(n||0)*100);const internalCosts={supplier:cents(calc.supplier),transport:cents(calc.transport),customs:cents(calc.customs),insurance:cents(calc.insurance),lastMile:cents(calc.lastMile),bankFees:cents(calc.bank),otherCosts:cents(calc.other),discount:cents(calc.discount),margin:cents(calc.margin)};try{const out=await adminApi("/api/admin/quotes",{method:"POST",body:JSON.stringify({requestId:selectedQuoteId,clientPriceCents:cents(calc.price),depositCents:cents(calc.price*pct/100),paymentPlan:mode,internalCosts})});$("adminMessage").textContent=`Devis ${out.id} enregistré sur le serveur. Seul le prix final est destiné au client.`;await loadServerAdmin();}catch(err){$("adminMessage").textContent=err.message;}});
+$("quoteList")?.addEventListener("click",e=>{const id=e.target.dataset.loadQuote;if(!id)return;selectedQuoteId=id;const q=safeRead(keys.quotes).find(x=>x.id===id);if(!q)return;notify(`Demande ${id} sélectionnée. Saisis les coûts fournisseur et transport.`);});
+$("saveQuotePrice")?.addEventListener("click",()=>{if(!selectedQuoteId){notify("Sélectionne d'abord une demande de devis reçue.");return;}const all=safeRead(keys.quotes),q=all.find(x=>x.id===selectedQuoteId);if(!q)return;const calc=calculateQuote();q.clientPrice=calc.price;q.internalCost=calc.cost;q.internalMargin=calc.margin;q.costBreakdown={supplier:calc.supplier,transport:calc.transport,customs:calc.customs,insurance:calc.insurance,lastMile:calc.lastMile,bank:calc.bank,other:calc.other,discount:calc.discount};q.status="Devis préparé";save(keys.quotes,all);addNotification("Prix de devis préparé",`${q.id} — prix proposé ${euro(calc.price)}`);renderAdmin();notify("Prix enregistré dans la gestion locale. Les coûts et la marge restent internes.");});
+renderNotifications();calculateQuote();
+const toggle=$("assistantToggle"),panel=$("assistantPanel");toggle.addEventListener("click",()=>{panel.hidden=!panel.hidden;toggle.setAttribute("aria-expanded",String(!panel.hidden));});$("assistantClose").addEventListener("click",()=>{panel.hidden=true;toggle.setAttribute("aria-expanded","false");});
+function botAnswer(q){const s=q.toLowerCase();if(/suiv|colis|numéro|numero/.test(s)){showPage("suivi");return"Pour suivre votre expédition, ouvrez « Suivi colis » et saisissez le numéro communiqué.";}if(/devis|prix|tarif|coût|cout/.test(s)){showPage("devis");return"Vous pouvez envoyer une demande de devis avec le pays, la ville, le mode de transport et la marchandise. Le tarif sera confirmé après étude.";}if(/service|bateau|maritime|avion|aérien|routier|camion|voiture/.test(s)){showPage("services");return"Nos catégories de services sont le fret maritime, le fret aérien, le transport routier et les demandes de transport de véhicules. Les disponibilités sont à confirmer.";}if(/afrique|pays|destination|ville/.test(s)){showPage("devis");return"Le formulaire contient les 54 pays d'Afrique. La disponibilité réelle de chaque trajet doit être confirmée.";}if(/contact|parler|joindre/.test(s)){showPage("contact");return"Consultez la rubrique Contact ou envoyez une demande détaillée depuis « Demander un devis ».";}return"Merci pour votre message. Je peux vous orienter vers le suivi, les services ou une demande de devis. Cet assistant de démonstration utilise des réponses prédéfinies.";}
+function addMsg(text,kind){const p=document.createElement("p");p.className=kind==="user"?"user-message":"bot-message";p.textContent=text;$("assistantMessages").appendChild(p);$("assistantMessages").scrollTop=$("assistantMessages").scrollHeight;}
+$("assistantForm").addEventListener("submit",e=>{e.preventDefault();const q=$("assistantInput").value.trim();if(!q)return;addMsg(q,"user");$("assistantInput").value="";setTimeout(()=>addMsg(botAnswer(q),"bot"),180);});
+document.querySelectorAll(".quick-questions button").forEach(b=>b.addEventListener("click",()=>{addMsg(b.dataset.question,"user");addMsg(botAnswer(b.dataset.question),"bot");}));
+
+$("locationBtn").addEventListener("click",()=>{if(!navigator.geolocation){notify("La géolocalisation n'est pas disponible sur cet appareil.");return;}const b=$("locationBtn");b.disabled=true;b.textContent="Localisation…";navigator.geolocation.getCurrentPosition(pos=>{$("qLocation").value=`GPS : ${pos.coords.latitude.toFixed(5)}, ${pos.coords.longitude.toFixed(5)}`;b.disabled=false;b.textContent="Position ajoutée";notify("Position ajoutée à votre demande.");},err=>{b.disabled=false;b.textContent="Réessayer";notify(err.code===1?"Autorisation de localisation refusée.":"Position indisponible. Vérifiez les réglages GPS.");},{enableHighAccuracy:true,timeout:10000,maximumAge:60000});});
+
+// Connexion administrateur et données persistantes côté serveur
+let serverAdmin=false;
+async function adminApi(url,opts={}){const r=await fetch(url,{credentials:"same-origin",...opts,headers:{"Content-Type":"application/json",...(opts.headers||{})}});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(data.error||"Erreur serveur");return data;}
+$("adminLoginForm")?.addEventListener("submit",async e=>{e.preventDefault();$("loginMessage").textContent="Connexion…";try{await adminApi("/api/auth/login",{method:"POST",body:JSON.stringify({email:$("adminEmail").value,password:$("adminPassword").value})});serverAdmin=true;$("adminLoginBox").hidden=true;$("adminWorkspace").hidden=false;$("loginMessage").textContent="";await loadServerAdmin();}catch(err){$("loginMessage").textContent=err.message;}});
+$("adminLogout")?.addEventListener("click",async()=>{try{await adminApi("/api/auth/logout",{method:"POST",body:"{}"});}catch{}serverAdmin=false;$("adminWorkspace").hidden=true;$("adminLoginBox").hidden=false;});
+async function loadServerAdmin(){if(!serverAdmin)return;try{const [requests,shipments,suppliers]=await Promise.all([adminApi("/api/admin/quote-requests"),adminApi("/api/admin/shipments"),adminApi("/api/admin/suppliers")]);$("quoteList").innerHTML=requests.map(q=>`<article class="quote-card"><b>${esc(q.id)} — ${esc(q.payload.name)}</b><p>${esc(q.payload.email)} · ${esc(q.payload.phone)} · WhatsApp ${esc(q.payload.whatsapp)}</p><p>${esc(q.payload.goods)} · ${esc(q.payload.size)}</p><p>${esc(q.payload.fromCity)}, ${esc(q.payload.fromCountry)} → ${esc(q.payload.toCity)}, ${esc(q.payload.toCountry)}</p><p>Adresse : ${esc(q.payload.deliveryAddress)}</p><small>${esc(q.created_at)} · ${esc(q.status)}</small><p>${esc(q.payload.details)}</p><button class="btn outline small" type="button" data-request-id="${esc(q.id)}" data-request-email="${esc(q.payload.email)}" data-origin="${esc([q.payload.fromCity,q.payload.fromCountry].filter(Boolean).join(", "))}" data-destination="${esc([q.payload.toCity,q.payload.toCountry].filter(Boolean).join(", "))}" data-goods="${esc(q.payload.goods)}">Utiliser pour créer le suivi</button></article>`).join("")||'<p class="empty-state">Aucune demande reçue.</p>';$("shipmentList").innerHTML=shipments.map(x=>`<article class="quote-card"><b>${esc(x.tracking_code)}</b><p>${esc(x.display_name)} · ${esc(x.email)}</p><p>${esc(x.origin)} → ${esc(x.destination)}</p><b>${esc(x.status)}</b></article>`).join("")||'<p class="empty-state">Aucune expédition.</p>';$("supplierList").innerHTML=suppliers.map(x=>`<article class="quote-card"><b>${esc(x.name)}</b><p>${esc(x.platform||"")} · ${esc(x.email||"")} · ${esc(x.phone||"")}</p><p>${esc(x.private_notes||"")}</p></article>`).join("")||'<p class="empty-state">Aucun fournisseur.</p>';}catch(err){$("adminMessage").textContent=err.message;}}
+$("quoteList")?.addEventListener("click",e=>{const b=e.target.closest("[data-request-id]");if(!b)return;selectedQuoteId=b.dataset.requestId;$("sEmail").value=b.dataset.requestEmail;$("sFromCity").value=b.dataset.origin;$("sToCity").value=b.dataset.destination;$("sGoods").value=b.dataset.goods;$("sCode").value="STB-"+new Date().getFullYear()+"-"+Math.random().toString(36).slice(2,7).toUpperCase();$("adminMessage").textContent="Demande sélectionnée. Complétez les informations de suivi puis créez l’expédition.";});
+$("supplierForm")?.addEventListener("submit",async e=>{if(!serverAdmin)return;e.preventDefault();try{await adminApi("/api/admin/suppliers",{method:"POST",body:JSON.stringify({name:$("supplierName").value,platform:$("supplierPlatform").value,email:$("supplierEmail").value,phone:$("supplierPhone").value,privateNotes:$("supplierNotes").value+" | Produit : "+$("supplierProduct").value+" | Prix indicatif : "+$("supplierPrice").value})});$("supplierForm").reset();await loadServerAdmin();notify("Fournisseur enregistré sur le serveur.");}catch(err){$("adminMessage").textContent=err.message;}});
+$("shipmentForm")?.addEventListener("submit",async e=>{if(!serverAdmin)return;e.preventDefault();const body={email:$("sEmail").value,trackingCode:$("sCode").value,origin:[$("sFromCity").value,$("sFromCountry").value].filter(Boolean).join(", "),destination:[$("sToCity").value,$("sToCountry").value].filter(Boolean).join(", "),carrier:$("sCarrier").value,status:$("sStatus").value,location:$("sLastLocation").value,eta:$("sEta").value,note:$("sNote").value};try{await adminApi("/api/admin/shipments",{method:"POST",body:JSON.stringify(body)});$("adminMessage").textContent="Expédition enregistrée sur le serveur. Le numéro de suivi est actif.";await loadServerAdmin();}catch(err){$("adminMessage").textContent=err.message;}});
+$("shipmentList")?.addEventListener("click",async e=>{const b=e.target.closest("[data-update]");if(!b||!serverAdmin)return;const code=b.dataset.update;try{await adminApi("/api/admin/shipments/"+encodeURIComponent(code),{method:"PATCH",body:JSON.stringify({status:document.querySelector(`[data-status-for="${CSS.escape(code)}"]`).value,note:document.querySelector(`[data-note-for="${CSS.escape(code)}"]`).value,location:document.querySelector(`[data-location-for="${CSS.escape(code)}"]`).value,eta:document.querySelector(`[data-eta-for="${CSS.escape(code)}"]`).value,carrier:document.querySelector(`[data-carrier-for="${CSS.escape(code)}"]`).value})});await loadServerAdmin();}catch(err){$("adminMessage").textContent=err.message;}});
+
+</script>
+</body></html>
