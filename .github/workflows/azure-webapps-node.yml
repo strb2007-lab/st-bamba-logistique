@@ -1,4 +1,14 @@
-name: ST BAMBA LOGISTIQUE
+name: ST BAMBA LOGISTIQUE - déploiement Render
+
+on:
+  workflow_dispatch:
+
+jobs:
+  information:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Information
+        run: echo "Le site est publié avec Render. Aucun fichier package-lock.json n'est nécessaire."
 
 on:
   workflow_dispatch:
